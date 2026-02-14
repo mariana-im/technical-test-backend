@@ -21,6 +21,22 @@ Laravel is a web application framework with expressive, elegant syntax. We belie
 
 Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
+## How to run the project
+
+Follow these steps to set up the backend locally:
+1. Clone the repository.
+2. Navigate to the project directory:
+- cd technical-test-backend
+3. Install dependencies:
+- Download and install PHP and add it to your system PATH.
+- Download composer -> composer install
+- Download XAMPP.
+- Generate Laravel application key -> php artisan key:generate
+- Run migrations -> php artisan migrate
+4. Create a .env file in the root directory.
+5. Edit .env accordingly.
+6. php artisan serve
+
 ## Learning Laravel
 
 Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
